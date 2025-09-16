@@ -1,0 +1,133 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.navbar{
+  font-size: 1.5rem;
+}
+
+.nav-link {
+  font-weight: 500;
+  margin-right: 15px;
+}
+#newsletterapp{
+    color :#28a745;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  line-height: 1.3;
+}
+
+.hero .btn-success {
+  background-color: #28a745;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.hero2 h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.hero2 p {
+  font-size: 1.2rem;
+}
+
+.features .feature-box h5 {
+  font-size: 1.1rem;
+}
+
+.features .feature-box p {
+  font-size: 0.95rem;
+  margin-top: 5px;
+}
+
+.features img {
+  max-width: 80%;
+}
+.why-section h3 {
+  font-size: 1.8rem;
+}
+
+.why-section p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.services {
+  background-color: #f9dca5; 
+}
+
+.services .card {
+  border: none;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+  position: relative;
+}
+
+.services .quote-mark {
+  position: absolute;
+  bottom: 10px;
+  right: 15px;
+  font-size: 3rem;
+  color: rgba(0, 0, 0, 0.1);
+  font-weight: bold;
+}
+.reading-section h2 {
+  font-size: 2rem;
+}
+
+.testimonials .testimonial-box {
+  position: relative;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.testimonials .testimonial-box p{
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.testimonials .quote-mark {
+  position: absolute;
+  bottom: 10px;
+  right: 15px;
+  font-size: 3rem;
+  color: rgba(0, 0, 0, 0.1);
+  font-weight: bold;
+}
+.subscribe-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.subscribe-section ul {
+  font-size: 1rem;
+}
+
+.subscribe-section .btn-success {
+  border-radius: 25px;
+  padding: 12px 30px;
+}
+
+.footer h6 {
+  margin-bottom: 15px;
+}
+
+.footer ul li {
+  margin-bottom: 8px;
+}
+
+.footer a:hover {
+  color: #28a745;
+}
+.bottom-footer {
+  font-size: 0.9rem;
+}
+
+.bottom-footer a:hover {
+  text-decoration: underline;
+}
